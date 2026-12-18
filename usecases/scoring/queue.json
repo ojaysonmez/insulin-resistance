@@ -1255,6 +1255,91 @@
         "usecases/scoring/R5.md",
         "usecases/scoring/R5.json"
       ]
+    },
+    {
+      "id": "R6",
+      "phase": "rescore",
+      "agent": "ir-usecase-scout",
+      "dims": "D2",
+      "rows": [
+        45
+      ],
+      "template": "rescore",
+      "needs": [],
+      "inputs": [],
+      "extra": "Signal type S2 found by the watch on 2026-12-18. Paper: PMID 43205710, DOI 10.1016/j.jcjd.2026.12.003 (read level when flagged: abstract). Why the watch flagged it: Prospective cohort of 847 women with prior GDM: HOMA-IR is associated with concurrent persistent glucose abnormality and raised AUC when added to a clinical model; cross-sectional, no PCE, SCORE2 or PREVENT comparator, so no trigger.",
+      "pause_after": false,
+      "state": "pending",
+      "attempts": 0,
+      "prompt": "usecases/scoring/units/R6.md",
+      "outputs": [
+        "usecases/scoring/R6.md",
+        "usecases/scoring/R6.json"
+      ]
+    },
+    {
+      "id": "R7",
+      "phase": "rescore",
+      "agent": "ir-usecase-scout",
+      "dims": "D2",
+      "rows": [
+        6,
+        32
+      ],
+      "template": "rescore",
+      "needs": [],
+      "inputs": [],
+      "extra": "Signal type S2 found by the watch on 2026-12-18. Paper: PMID 43205338, DOI 10.1016/j.dsx.2026.103519 (read level when flagged: abstract). Why the watch flagged it: Prospective cohort of 66 adults admitted with DKA: autoantibody testing and post-meal C-peptide (after DKA resolution) show reclassification of some T2D labels to LADA spectrum; single centre, no external validation, no guideline source.",
+      "pause_after": false,
+      "state": "pending",
+      "attempts": 0,
+      "prompt": "usecases/scoring/units/R7.md",
+      "outputs": [
+        "usecases/scoring/R7.md",
+        "usecases/scoring/R7.json"
+      ]
+    },
+    {
+      "id": "R8",
+      "phase": "rescore",
+      "agent": "ir-usecase-scout",
+      "dims": "D2",
+      "rows": [
+        6
+      ],
+      "template": "rescore",
+      "needs": [],
+      "inputs": [],
+      "extra": "Signal type S2 found by the watch on 2026-12-18. Paper: PMID 43204581, DOI 10.1371/journal.pone.0364578 (read level when flagged: abstract). Why the watch flagged it: Cross-sectional study in Mwanza, Tanzania: LADA (GAD65-positive) in 12.1 percent of clinically diagnosed T2D; C-peptide and eGDR (non-insulin surrogate) are reported, single centre, no trigger.",
+      "pause_after": false,
+      "state": "pending",
+      "attempts": 0,
+      "prompt": "usecases/scoring/units/R8.md",
+      "outputs": [
+        "usecases/scoring/R8.md",
+        "usecases/scoring/R8.json"
+      ]
+    },
+    {
+      "id": "R9",
+      "phase": "rescore",
+      "agent": "ir-usecase-scout",
+      "dims": "D2",
+      "rows": [
+        20
+      ],
+      "template": "rescore",
+      "needs": [],
+      "inputs": [],
+      "extra": "Signal type S2 found by the watch on 2026-12-18. Paper: PMID 43200105, DOI 10.1186/s13098-026-02372-0 (read level when flagged: abstract). Why the watch flagged it: Pooled analysis of 66 published alpha-lipoic-acid-induced insulin autoimmune syndrome case reports with insulin levels and outcomes; case-level data, no comparison group, no retraction or correction stated.",
+      "pause_after": false,
+      "state": "pending",
+      "attempts": 0,
+      "prompt": "usecases/scoring/units/R9.md",
+      "outputs": [
+        "usecases/scoring/R9.md",
+        "usecases/scoring/R9.json"
+      ]
     }
   ]
 }

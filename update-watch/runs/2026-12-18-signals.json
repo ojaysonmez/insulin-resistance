@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "signals": [
+    {
+      "type": "S2",
+      "rows": [45],
+      "dimensions": ["D2"],
+      "pmid": "43205710",
+      "doi": "10.1016/j.jcjd.2026.12.003",
+      "read_level": "abstract",
+      "note": "Prospective cohort of 847 women with prior GDM: HOMA-IR is associated with concurrent persistent glucose abnormality and raised AUC when added to a clinical model; cross-sectional, no PCE, SCORE2 or PREVENT comparator, so no trigger."
+    },
+    {
+      "type": "S2",
+      "rows": [6, 32],
+      "dimensions": ["D2"],
+      "pmid": "43205338",
+      "doi": "10.1016/j.dsx.2026.103519",
+      "read_level": "abstract",
+      "note": "Prospective cohort of 66 adults admitted with DKA: autoantibody testing and post-meal C-peptide (after DKA resolution) show reclassification of some T2D labels to LADA spectrum; single centre, no external validation, no guideline source."
+    },
+    {
+      "type": "S2",
+      "rows": [6],
+      "dimensions": ["D2"],
+      "pmid": "43204581",
+      "doi": "10.1371/journal.pone.0364578",
+      "read_level": "abstract",
+      "note": "Cross-sectional study in Mwanza, Tanzania: LADA (GAD65-positive) in 12.1 percent of clinically diagnosed T2D; C-peptide and eGDR (non-insulin surrogate) are reported, single centre, no trigger."
+    },
+    {
+      "type": "S2",
+      "rows": [20],
+      "dimensions": ["D2"],
+      "pmid": "43200105",
+      "doi": "10.1186/s13098-026-02372-0",
+      "read_level": "abstract",
+      "note": "Pooled analysis of 66 published alpha-lipoic-acid-induced insulin autoimmune syndrome case reports with insulin levels and outcomes; case-level data, no comparison group, no retraction or correction stated."
+    }
+  ],
+  "new_candidates": []
+}
