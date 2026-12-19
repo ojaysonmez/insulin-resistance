@@ -49,3 +49,4 @@ date	window	records	candidates	entries	urgent	subagent_tokens	subagent_tool_uses
 2026-12-16	2026-12-14 to 2026-12-16	4	2	0	no	41093	3	27851	
 2026-12-17	2	5	3	0	no	49152	4	46976	no registry change; PERSON and TRIO-BD older than 3 years, check by hand; 4 registry IDs need hand check
 2026-12-18	2	12	7	0	no	62177	5	84772	no registry change; NCT03708419 and NCT02519543 older than 3 years, check by hand; 4 registry IDs not covered by script; 4 signals queued (R6 to R9)
+2026-12-19	2	4	2	0	no	46734	4	37046	no registry change; no stale flags; registry IDs CTRI/2026/09/117733, IRCT20170812035642N11, ISRCTN74144960, ISRCTN11215387 need hand check; check_citations exit 1 with the two known urgent flags only; 0 signals
