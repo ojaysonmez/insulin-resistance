@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-20",
+  "signals": [
+    {
+      "type": "S2",
+      "rows": [17],
+      "dimensions": [],
+      "pmid": "43208992",
+      "doi": "10.1111/jdi.70521",
+      "read_level": "abstract",
+      "note": "Single-centre nomogram for early insulin resistance in obese or overweight adults (ultrasound liver and pancreas fat fraction plus clinical indicators, fasting insulin as predictor) with an external validation cohort of 100; may bear on the individual-risk-prediction row, but the IR outcome definition and full validation design were not visible in the truncated abstract, and rubric dimensions were not defined in the candidates file, so none are assigned."
+    }
+  ],
+  "new_candidates": []
+}
